@@ -1,20 +1,20 @@
 {
-  "name": "hatch_jupyter_builder",
-  "package": "hatch-jupyter-builder",
-  "version": "1.0.0",
-  "title": "مكتبة hatch_jupyter_builder — مكتبة hatch_jupyter_builder للغة APL للغة APL",
-  "description": "مكتبة hatch_jupyter_builder للغة APL. كلمات عربية للغة APL تلف حزمة hatch_jupyter_builder.",
-  "entry": "hatch_jupyter_builder_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hatch-jupyter-builder"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hatch_jupyter_builder"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hatch_jupyter_builder"
+ "name": "hatch_jupyter_builder",
+ "package": "hatch-jupyter-builder",
+ "version": "1.0.0",
+ "title": "مكتبة hatch_jupyter_builder للغة APL",
+ "description": "مكتبة hatch_jupyter_builder للغة APL. كلمات عربية للغة APL تلف حزمة hatch_jupyter_builder.",
+ "entry": "hatch_jupyter_builder_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hatch-jupyter-builder"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hatch_jupyter_builder"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hatch_jupyter_builder"
 }
