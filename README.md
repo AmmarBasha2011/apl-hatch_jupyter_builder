@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة hatch_jupyter_builder للغة APL
 
 مكتبة hatch_jupyter_builder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hatch_jupyter_builder`.
